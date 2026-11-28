@@ -2,8 +2,6 @@
 
 [![CI](https://github.com/DINESH-7S/elderguard-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/DINESH-7S/elderguard-ai/actions/workflows/ci.yml)
 
-**Care that reaches them, wherever you are.**
-
 ElderGuard is a connected care app for older adults and the people around them. An elder, their family caregiver, their doctor, a pharmacy and a hospital all work from the same live record, each through a portal built for what they actually need to do.
 
 We built it as our mini project at SNS College of Technology, Coimbatore (course 23ITP202, Mini Project I).
