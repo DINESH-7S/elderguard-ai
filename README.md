@@ -1,4 +1,4 @@
-# ElderGuard AI
+<img src="https://raw.githubusercontent.com/DINESH-7S/DINESH-7S/main/assets/banner-elderguard.svg" alt="ElderGuard AI: medicine reminders and tiered SOS escalation for elders" width="100%">
 
 [![CI](https://github.com/DINESH-7S/elderguard-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/DINESH-7S/elderguard-ai/actions/workflows/ci.yml)
 
